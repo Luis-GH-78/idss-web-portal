@@ -1,0 +1,21 @@
+{
+  "name": "idss-portal",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 8765 --strictPort",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 8766 --strictPort"
+  },
+  "dependencies": {
+    "bootstrap": "5.3.8",
+    "@popperjs/core": "2.11.8"
+  },
+  "devDependencies": {
+    "vite": "8.3.5"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}

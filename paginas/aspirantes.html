@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Aspirantes | Portal IDSSI</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Poppins:wght@500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet"/>
+
+
+<meta content="Portal informativo de Ingeniería en Desarrollo de Software y Sistemas Inteligentes. Conoce el programa, sus docentes y la vida universitaria." name="description"/></head>
+<body><a class="visually-hidden-focusable salto-contenido" href="#contenido">Saltar al contenido</a>
+<header class="header sticky-top"><nav aria-label="Navegación principal" class="navbar navbar-expand-xl"><div class="container">
+<a class="navbar-brand d-flex align-items-center gap-3" href="../index.html"><img alt="IDSSI" class="logo" src="/img/logo-idssi.jpeg"/><span class="marca"><span class="marca-titulo">IDSSI<span class="marca-punto">.</span></span><span class="marca-subtitulo">Software y sistemas inteligentes</span></span></a>
+<button aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú de navegación" class="navbar-toggler" data-bs-target="#menuPrincipal" data-bs-toggle="collapse" type="button"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="menuPrincipal"><ul class="navbar-nav ms-auto align-items-xl-center"><li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li><li class="nav-item"><a class="nav-link" href="../paginas/plan-estudios.html">Plan de estudios</a></li><li class="nav-item"><a class="nav-link" href="../paginas/infraestructura.html">Infraestructura</a></li><li class="nav-item"><a class="nav-link" href="../paginas/docentes.html">Docentes</a></li><li class="nav-item"><a class="nav-link" href="../paginas/vida-universitaria.html">Vida universitaria</a></li><li class="nav-item"><a aria-current="page" class="nav-link active" href="../paginas/aspirantes.html">Aspirantes</a></li><li class="nav-item"><a class="nav-link" href="../paginas/contacto.html">Contacto</a></li></ul></div>
+</div></nav></header><main id="contenido" tabindex="-1"><section class="hero">
+<div class="container">
+<p class="hero-kicker">UNIVERSIDAD DE LA SIERRA JUÁREZ</p><h1 class="display-5 fw-bold">
+                    Aspirantes IDSSI
+                </h1>
+<p>
+                    Inicia tu proceso de admisión y forma parte de la Ingeniería en Desarrollo de Software y Sistemas Inteligentes.
+                </p>
+</div>
+</section><section class="seccion">
+<div class="container">
+<h2 class="titulo-seccion">
+                    Perfil de Ingreso
+                </h2>
+<div class="row g-4 docentes">
+<div class="col-md-6 col-lg-4 d-flex"><div class="docente-card card w-100">
+<h3>Pensamiento Lógico</h3>
+<p>Capacidad para resolver problemas y analizar situaciones.</p>
+</div></div>
+<div class="col-md-6 col-lg-4 d-flex"><div class="docente-card card w-100">
+<h3>Interés Tecnológico</h3>
+<p>Gusto por la informática y las tecnologías emergentes.</p>
+</div></div>
+<div class="col-md-6 col-lg-4 d-flex"><div class="docente-card card w-100">
+<h3>Trabajo en Equipo</h3>
+<p>Disposición para colaborar y desarrollar proyectos.</p>
+</div></div>
+</div>
+</div>
+</section><section class="seccion">
+<div class="container">
+<h2 class="titulo-seccion">
+                    Proceso de Admisión
+                </h2>
+<div class="row g-4 docentes">
+<div class="col-md-6 col-lg-4 d-flex"><div class="docente-card card w-100">
+<h3>1</h3>
+<p>Consulta la convocatoria.</p>
+</div></div>
+<div class="col-md-6 col-lg-4 d-flex"><div class="docente-card card w-100">
+<h3>2</h3>
+<p>Realiza tu prerregistro.</p>
+</div></div>
+<div class="col-md-6 col-lg-4 d-flex"><div class="docente-card card w-100">
+<h3>3</h3>
+<p>Presenta tu examen de admisión.</p>
+</div></div>
+</div>
+</div>
+</section><section class="seccion">
+<div class="container">
+<h2 class="titulo-seccion">
+                    Demostración de prerregistro
+                </h2>
+<p class="alert alert-info" id="aviso-demo">Demostración: este formulario no envía ni guarda solicitudes y no genera un folio de admisión. No ingreses datos personales reales.</p>
+<form aria-describedby="aviso-demo" class="row g-3 formulario" id="formAspirante" onsubmit="event.preventDefault(); registrarAspirante()">
+<div class="col-md-6"><label class="form-label" for="nombre">Nombre completo</label><input aria-label="Nombre completo" autocomplete="off" class="form-control" id="nombre" placeholder="Nombre completo" required="" type="text"/></div>
+<div class="col-md-6"><label class="form-label" for="curp">CURP</label><input aria-label="CURP" autocomplete="off" class="form-control" id="curp" placeholder="CURP" required="" type="text"/></div>
+<div class="col-md-6"><label class="form-label" for="correo">Correo electrónico</label><input aria-label="Correo electrónico" autocomplete="off" class="form-control" id="correo" placeholder="Correo electrónico" required="" type="email"/></div>
+<div class="col-md-6"><label class="form-label" for="telefono">Teléfono</label><input aria-label="Teléfono" autocomplete="off" class="form-control" id="telefono" placeholder="Teléfono" required="" type="tel"/></div>
+<div class="col-md-6"><label class="form-label" for="escuela">Escuela de procedencia</label><input aria-label="Escuela de procedencia" autocomplete="off" class="form-control" id="escuela" placeholder="Escuela de procedencia" required="" type="text"/></div>
+<div class="col-md-6"><label class="form-label" for="promedio">Promedio de bachillerato</label><input aria-label="Promedio de bachillerato" autocomplete="off" class="form-control" id="promedio" placeholder="Promedio de bachillerato" required="" step="any" type="number"/></div>
+<div class="col-12"><button class="btn btn-primary" type="submit">
+
+                        Probar formulario
+
+                    </button></div>
+</form>
+<div aria-live="polite" class="resultado" id="resultado" role="status"></div>
+</div>
+</section></main>
+
+<!-- PERFIL DE INGRESO -->
+
+<!-- PROCESO -->
+
+<!-- FORMULARIO -->
+
+<!--FOOTER-->
+<footer class="footer">
+<div class="container"><div class="row g-4 footer-contenido">
+<!-- Información -->
+<div class="col-sm-6 col-lg-3"><div>
+<h3>Portal IDSSI</h3>
+<p>
+                    Ingeniería en Desarrollo de Software<br/>
+                    y Sistemas Inteligentes
+                </p>
+</div></div>
+<!-- Contacto -->
+<div class="col-sm-6 col-lg-3"><div>
+<h3>Contacto</h3>
+<p>Universidad de la Sierra Juárez</p>
+<p>
+<i aria-hidden="true" class="fas fa-envelope"></i>
+                    idssi@unsij.edu.mx
+                </p>
+<p>
+<i aria-hidden="true" class="fas fa-phone"></i>
+                    (951) 123 4567
+                </p>
+</div></div>
+<!-- Ubicación -->
+<div class="col-sm-6 col-lg-3"><div>
+<h3>Ubicación</h3>
+<p>
+<i aria-hidden="true" class="fas fa-map-marker-alt"></i>
+                    Ixtlán de Juárez, Oaxaca, México
+                </p>
+<p>
+                    Campus UNSIJ
+                </p>
+<p>
+<a href="https://maps.google.com" rel="noopener noreferrer" target="_blank">
+
+                        Ver en Google Maps
+
+                    </a>
+</p>
+</div></div>
+<!-- Redes -->
+<div class="col-sm-6 col-lg-3"><div>
+<h3>Redes Sociales</h3>
+<div class="redes-footer">
+<a aria-label="Facebook" href="https://www.facebook.com/share/196uN6BT1V/" rel="noopener noreferrer" target="_blank">
+<i aria-hidden="true" class="fab fa-facebook-f"></i>
+</a>
+<a aria-label="Instagram" href="https://www.instagram.com/idssi.unsij?igsh=MWpvcnEzaDlybDIzcg==" rel="noopener noreferrer" target="_blank">
+<i aria-hidden="true" class="fab fa-instagram"></i>
+</a>
+<a aria-label="TikTok" href="https://vt.tiktok.com/ZSQEa83QW/" rel="noopener noreferrer" target="_blank">
+<i aria-hidden="true" class="fab fa-tiktok"></i>
+</a>
+</div>
+</div></div>
+</div></div>
+<div class="copyright">
+
+            © 2026 Portal IDSSI - UNSIJ
+
+        </div>
+</footer>
+
+<script type="module" src="../js/aspirantes.js"></script>
+<script type="module" src="../js/interfaz.js"></script></body>
+</html>
